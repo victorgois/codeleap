@@ -29,6 +29,8 @@ A modern, feature-rich social network application built with React, showcasing a
 - **date-fns** - Date formatting
 - **react-intersection-observer** - Infinite scroll implementation
 - **CSS Variables** - Design system with consistent theming
+- **Vitest** - Unit testing framework (Jest-compatible)
+- **React Testing Library** - Component testing utilities
 
 ## Getting Started
 
@@ -65,6 +67,30 @@ npm run build
 ```
 
 The built files will be in the `dist` directory.
+
+### Running Tests
+
+```bash
+# Run tests in watch mode
+npm test
+
+# Run tests once
+npm run test:run
+
+# Run tests with UI
+npm run test:ui
+
+# Run tests with coverage
+npm run test:coverage
+```
+
+**Test Coverage:**
+- ✅ 82 tests passing
+- ✅ Utilities (mentions, date formatting)
+- ✅ Custom hooks (useLikes, useComments)
+- ✅ API service (all CRUD operations)
+- ✅ Components (LoginScreen, Header, PostForm, PostCard)
+- ✅ Edge cases and error handling
 
 ## Project Structure
 
