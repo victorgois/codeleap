@@ -218,6 +218,3 @@ Potential features for future iterations:
 
 This project was created as part of the CodeLeap frontend assessment.
 
-## Contact
-
-For questions or issues, please contact: vini.garcia@codeleap.co.uk
